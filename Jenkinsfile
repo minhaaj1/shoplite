@@ -9,7 +9,7 @@ pipeline {
     environment {
         // ---- CHANGE THESE TWO LINES ----
         DOCKERHUB_USER = 'minhaj1'
-        GITHUB_REPO    = 'https://github.com/minhaaj1/shoplite.git'
+        GITHUB_REPO    = 'github.com/minhaaj1/shoplite.git'
         // --------------------------------
         IMAGE_TAG      = "v${env.BUILD_NUMBER}"
         FRONTEND_IMAGE = "${DOCKERHUB_USER}/shoplite-frontend"
